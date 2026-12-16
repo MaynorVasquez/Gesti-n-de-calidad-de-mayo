@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\":\"VANGkmNrlP\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Gesti\u00f3n de Calidad</b></span>\",\"col\":12}},{\"id\":\"hiNBu0_HIK\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reportes claves</b></span>\",\"col\":12}},{\"id\":\"QMWRrf1HIa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"An\u00e1lisis de Tendencia por formulario\",\"col\":6}},{\"id\":\"qDkxkSOhUD\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"An\u00e1lisis tendencia por producto\",\"col\":6}},{\"id\":\"eKzh9r8BqB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"An\u00e1lisis de Inspecci\u00f3n BPM\",\"col\":6}},{\"id\":\"MFM1fXD7eu\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"An\u00e1lisis orden y limpieza\",\"col\":6}},{\"id\":\"1X1JxFBDrm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"An\u00e1lisis Lavado de Manos ATP\",\"col\":6}},{\"id\":\"l1C9udAI-n\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"An\u00e1lisis Inspecci\u00f3n de transportes\",\"col\":3}},{\"id\":\"Mp6aqrhjoj\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"LrDVGqE5Fg\",\"type\":\"card\",\"data\":{\"card_name\":\"Control de calidad del producto\",\"col\":5}},{\"id\":\"IlgortiCOy\",\"type\":\"card\",\"data\":{\"card_name\":\"Control de Orden y Limpieza\",\"col\":4}},{\"id\":\"JkbKPaDZeX\",\"type\":\"card\",\"data\":{\"card_name\":\"Inispecci\u00f3n de Personal\",\"col\":4}},{\"id\":\"7W7p4fZoOX\",\"type\":\"card\",\"data\":{\"card_name\":\"Plantilla de formatos\",\"col\":4}},{\"id\":\"x_061FWARF\",\"type\":\"card\",\"data\":{\"card_name\":\"Configuraci\u00f3n\",\"col\":4}}]",
+ "content": "[{\"id\":\"VANGkmNrlP\",\"type\":\"header\",\"data\":{\"text\":\"<span style=\\\"font-size: 18px; letter-spacing: 0.18px;\\\"><b>Gestión de Calidad</b></span>\",\"col\":12}},{\"id\":\"hiNBu0_HIK\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Reportes claves</b></span>\",\"col\":12}},{\"id\":\"QMWRrf1HIa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Análisis de Tendencia por formulario\",\"col\":6}},{\"id\":\"qDkxkSOhUD\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Análisis tendencia por producto\",\"col\":6}},{\"id\":\"eKzh9r8BqB\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Análisis de Inspección BPM\",\"col\":6}},{\"id\":\"MFM1fXD7eu\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Análisis orden y limpieza\",\"col\":6}},{\"id\":\"1X1JxFBDrm\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Análisis Lavado de Manos ATP\",\"col\":6}},{\"id\":\"l1C9udAI-n\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Análisis Inspección de transportes\",\"col\":3}},{\"id\":\"Mp6aqrhjoj\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"LrDVGqE5Fg\",\"type\":\"card\",\"data\":{\"card_name\":\"Control de calidad del producto\",\"col\":5}},{\"id\":\"IlgortiCOy\",\"type\":\"card\",\"data\":{\"card_name\":\"Control de Orden y Limpieza\",\"col\":4}},{\"id\":\"JkbKPaDZeX\",\"type\":\"card\",\"data\":{\"card_name\":\"Inispección de Personal\",\"col\":4}},{\"id\":\"7W7p4fZoOX\",\"type\":\"card\",\"data\":{\"card_name\":\"Plantilla de formatos\",\"col\":4}},{\"id\":\"x_061FWARF\",\"type\":\"card\",\"data\":{\"card_name\":\"Configuración\",\"col\":4}}]",
  "creation": "2026-02-26 17:16:00.933289",
  "custom_blocks": [],
  "docstatus": 0,
@@ -35,7 +35,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Inispecci\u00f3n de Personal",
+   "label": "Inispección de Personal",
    "link_count": 2,
    "link_type": "DocType",
    "onboard": 0,
@@ -44,7 +44,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Inspecci\u00f3n de Personal",
+   "label": "Inspección de Personal",
    "link_count": 0,
    "link_to": "QC Inspeccion de Personal",
    "link_type": "DocType",
@@ -93,7 +93,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Paros de produci\u00f3n",
+   "label": "Paros de produción",
    "link_count": 0,
    "link_to": "QC Paros de Produccion",
    "link_type": "DocType",
@@ -103,7 +103,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Configuraci\u00f3n",
+   "label": "Configuración",
    "link_count": 4,
    "link_type": "DocType",
    "onboard": 0,
@@ -132,7 +132,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "\u00c1reas de limpieza",
+   "label": "Áreas de limpieza",
    "link_count": 0,
    "link_to": "QC Area de limpieza",
    "link_type": "DocType",
@@ -142,7 +142,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Parametros Inspecci\u00f3n de vehiculos",
+   "label": "Parametros Inspección de vehiculos",
    "link_count": 0,
    "link_to": "QC Parametros de inspeccion vehiculos",
    "link_type": "DocType",
@@ -171,7 +171,7 @@
   {
    "hidden": 0,
    "is_query_report": 0,
-   "label": "Inspecci\u00f3n y liberaci\u00f3n de veh\u00edculos",
+   "label": "Inspección y liberación de vehículos",
    "link_count": 0,
    "link_to": "QC Inspeccion y Liberacion de Vehiculos",
    "link_type": "DocType",
@@ -179,7 +179,7 @@
    "type": "Link"
   }
  ],
- "modified": "2026-10-13 15:26:46.210479",
+ "modified": "2026-12-16 00:00:00.000000",
  "modified_by": "Administrator",
  "module": "may_quality_management",
  "name": "May Quality Management",
@@ -194,51 +194,53 @@
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "An\u00e1lisis Inspecci\u00f3n de transportes",
-   "link_to": "An\u00e1lisis de Inspecci\u00f3n de transporte",
+   "label": "Análisis Inspección de transportes",
+   "link_to": "Análisis de Inspección de transporte",
    "report_ref_doctype": "QC Inspeccion y Liberacion de Vehiculos",
    "type": "Report"
   },
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "An\u00e1lisis orden y limpieza",
-   "link_to": "An\u00e1lisis de Tendencia de Orden y Limpieza",
+   "label": "Análisis orden y limpieza",
+   "link_to": "Análisis de Tendencia de Orden y Limpieza",
    "report_ref_doctype": "QC Orden y Limpieza",
    "type": "Report"
   },
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "An\u00e1lisis Lavado de Manos ATP",
-   "link_to": "An\u00e1lisis Lavado de Manos ATP",
+   "label": "Análisis Lavado de Manos ATP",
+   "link_to": "Análisis Lavado de Manos ATP",
    "report_ref_doctype": "QC Lavado de Manos ATP",
    "type": "Report"
   },
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "An\u00e1lisis de Tendencia por formulario",
-   "link_to": "An\u00e1lisis de Tendencia por Producto",
+   "label": "Análisis de Tendencia por formulario",
+   "link_to": "Análisis de Tendencia por Producto",
    "report_ref_doctype": "QC Producto Muestra",
    "type": "Report"
   },
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "An\u00e1lisis tendencia por producto",
-   "link_to": "An\u00e1lisis de Tendencia de Control de Calidad",
+   "label": "Análisis tendencia por producto",
+   "link_to": "Análisis de Tendencia de Control de Calidad",
    "report_ref_doctype": "QC Producto Muestra",
    "type": "Report"
   },
   {
    "color": "Grey",
    "doc_view": "List",
-   "label": "An\u00e1lisis de Inspecci\u00f3n BPM",
-   "link_to": "An\u00e1lisis de Inspecci\u00f3n BPM a Personal",
+   "label": "Análisis de Inspección BPM",
+   "link_to": "Análisis de Inspección BPM a Personal",
    "report_ref_doctype": "QC Inspeccion de Personal",
    "type": "Report"
   }
  ],
- "title": "May Quality Management"
+ "title": "May Quality Management",
+ "type": "Workspace",
+ "app": "may_quality_management"
 }
