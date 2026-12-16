@@ -63,6 +63,7 @@ add_to_apps_screen = [
         "logo": "/assets/may_quality_management/images/qc-dashboard.png",
         "title": "QC Dashboard",
         "route": "/qc-dashboard",
+        "desk_route": "/desk/may_quality_management/may-quality-management",
         "has_permission": "may_quality_management.permissions.has_app_permission",
     },
 ]
