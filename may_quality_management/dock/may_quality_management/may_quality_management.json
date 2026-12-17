@@ -14,11 +14,10 @@
    "title": "Calidad"
   }
  ],
- "modified": "2026-12-17 10:00:00.000000",
+ "modified": "2026-12-17 12:00:00.000000",
  "modified_by": "Administrator",
  "name": "may_quality_management",
  "owner": "Administrator",
  "standard": 1,
- "user": "",
- "mount_on": "erpnext"
+ "user": ""
 }
