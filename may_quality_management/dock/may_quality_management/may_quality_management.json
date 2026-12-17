@@ -12,17 +12,9 @@
    "link_to": "may_quality_management",
    "link_type": "Sidebar",
    "title": "Calidad"
-  },
-  {
-   "added": 0,
-   "hidden": 0,
-   "icon": "quality-seal-soft",
-   "link_type": "URL",
-   "title": "QC Dashboard",
-   "url": "/qc-dashboard"
   }
  ],
- "modified": "2026-12-17 09:00:00.000000",
+ "modified": "2026-12-17 10:00:00.000000",
  "modified_by": "Administrator",
  "name": "may_quality_management",
  "owner": "Administrator",
